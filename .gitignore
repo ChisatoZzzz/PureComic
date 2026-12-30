@@ -1,0 +1,22 @@
+# Local configuration & secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.apk
+
+# Gradle & build outputs
+.gradle/
+build/
+*/build/
+*/*/build/
+.kotlin/
+
+# Local debug, private docs & IDE files
+local_debug/
+docs/
+.idea/
+*.iml
+captures/
+.DS_Store
+*.log
